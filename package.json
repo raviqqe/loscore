@@ -21,7 +21,7 @@
   "scripts": {
     "build": "rslib build",
     "build:doc": "deno doc --unstable-sloppy-imports --html --name='🕹 Loscore' src/index.ts src/async.ts",
-    "lint": "biome ci && knip",
+    "lint": "biome ci --error-on-warnings && knip",
     "test": "vitest --coverage"
   },
   "devDependencies": {
